@@ -95,20 +95,28 @@ The direct-routing customer chat revision is under local development: it will di
 
 ## Performance
 
-<div align="center">
 <table>
 <tr>
-<td align="center" width="33%"><h1>91.55%</h1>Validation accuracy</td>
-<td align="center" width="33%"><h1>91.56%</h1>Validation Macro-F1</td>
-<td align="center" width="33%"><h1>0.9987</h1>OOS AUROC</td>
+<td align="center"><strong>91.55%</strong><br/><sub>Validation Accuracy</sub></td>
+<td align="center"><strong>91.56%</strong><br/><sub>Validation Macro-F1</sub></td>
+<td align="center"><strong>0.9987</strong><br/><sub>OOS AUROC</sub></td>
+</tr>
+<tr>
+<th align="left">Validation metric</th>
+<th align="center">Baseline</th>
+<th align="center">Optimized</th>
+</tr>
+<tr>
+<td>Accuracy</td>
+<td align="center">82.36%</td>
+<td align="center"><strong>91.55%</strong></td>
+</tr>
+<tr>
+<td>Macro-F1</td>
+<td align="center">79.32%</td>
+<td align="center"><strong>91.56%</strong></td>
 </tr>
 </table>
-</div>
-
-| Validation metric | Baseline | Optimized |
-| :--- | ---: | ---: |
-| Accuracy | 82.36% | **91.55%** |
-| Macro-F1 | 79.32% | **91.56%** |
 
 Validation uses 2,001 examples. OOS AUROC is from a separate robustness evaluation; OOS FPR95 was 0.85%. These metrics do not measure multilingual end-to-end accuracy.
 
@@ -136,15 +144,13 @@ The original project README reports the following separate CUDA parity benchmark
 
 ## Deployment
 
-<div align="center">
 <table>
 <tr>
-<td align="center" width="33%"><h2>29%</h2>Initial image reduction</td>
-<td align="center" width="33%"><h2>1 → 3 → 1</h2>Verified autoscaling</td>
-<td align="center" width="33%"><h2>569 MiB</h2>Dual-model memory</td>
+<td align="center"><strong>29%</strong><br/><sub>Initial image reduction</sub></td>
+<td align="center"><strong>1 → 3 → 1</strong><br/><sub>Verified autoscaling</sub></td>
+<td align="center"><strong>569 MiB</strong><br/><sub>Dual-model memory</sub></td>
 </tr>
 </table>
-</div>
 
 ```mermaid
 flowchart TD
