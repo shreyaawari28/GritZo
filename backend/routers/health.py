@@ -13,6 +13,7 @@ router = APIRouter(tags=["health"])
 
 
 def _build_snapshot(request: Request) -> dict[str, object]:
+    """Collect model and database readiness status into a health snapshot."""
     inference: InferenceService = request.app.state.inference
     db: DatabaseManager = request.app.state.db
     snap = inference.health_snapshot()
